@@ -1,0 +1,143 @@
+/* General Page Styling */
+body {
+    /* ADD these lines: */
+    background-image: url('bg.jpg');
+    background-size: cover;    /* Makes image fill the screen */
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    /* Keep these lines the same: */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow: hidden;
+    position: relative;
+}
+
+/* LANDING PAGE */
+#landing-page {
+    text-align: center;
+    z-index: 20;
+    animation: fadeIn 1s;
+}
+
+#landing-page h1 {
+    font-size: 3rem;
+    color: #d63384;
+    margin-bottom: 20px;
+}
+
+#startBtn {
+    padding: 15px 40px;
+    font-size: 1.5rem;
+    background-color: #ff4d6d;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(255, 77, 109, 0.4);
+    transition: transform 0.2s;
+}
+
+#startBtn:hover { transform: scale(1.1); }
+
+/* MAIN PAGE */
+#main-page {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#container {
+    background: #E491C9;
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    text-align: center;
+    z-index: 10;
+    width: 90%;
+    max-width: 400px; /* Keeps box nice and compact */
+    position: relative;
+}
+
+/* 🖼️ TOP IMAGE STYLE */
+#top-image {
+    width: 100%;
+    max-width: 200px; /* Limits the image size so it looks cute */
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+h1 {
+    color: #d63384;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    margin-top: 10px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-top: 10px;
+    min-height: 50px; /* Ensures space for buttons */
+}
+
+button {
+    padding: 10px 25px;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+#yesBtn {
+    background-color: #ff4d6d;
+    color: white;
+    z-index: 100;
+}
+
+#noBtn {
+    background-color: #e9ecef;
+    color: #495057;
+    position: absolute; /* Allows it to move freely */
+}
+
+.hidden { display: none !important; }
+
+/* Celebration Styles */
+#celebration img {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 15px;
+}
+
+/* Floating Hearts */
+.heart {
+    position: absolute;
+    bottom: -50px;
+    color: #ff4d6d;
+    font-size: 24px;
+    animation: floatUp linear forwards;
+    z-index: 1;
+    opacity: 0.8;
+}
+
+@keyframes floatUp {
+    0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+    100% { transform: translateY(-110vh) rotate(360deg); opacity: 0; }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
